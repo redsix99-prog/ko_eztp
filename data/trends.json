@@ -3,6 +3,20 @@
  "note": "Editor's trend notes. These are practical observations, not official statistics. Official figures are shown separately in the statistics panel once synced.",
  "items": [
   {
+   "id": "stats-2026-12",
+   "date": "2026-12-07",
+   "tag": "Official data",
+   "status": "draft",
+   "auto": true,
+   "title": "Where international visitors went: latest official figures",
+   "summary": "According to Korea Tourism Organization data, the regions with the most international visitors over the period 2026-10-11 to 2026-11-07 were Seoul, Incheon, Gyeonggi. Figures are daily unique visitors based on mobile data.",
+   "related": [],
+   "source": {
+    "name": "Korea Tourism Data Lab",
+    "url": "https://datalab.visitkorea.or.kr/"
+   }
+  },
+  {
    "id": "stats-2026-11",
    "date": "2026-11-15",
    "tag": "Official data",
