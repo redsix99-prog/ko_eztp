@@ -1,7 +1,7 @@
 {
  "status": "ok",
- "updated": "2026-11-15",
- "period": "2026-09-19 to 2026-10-16 (28 days of data)",
+ "updated": "2026-12-07",
+ "period": "2026-10-11 to 2026-11-07 (28 days of data)",
  "note": "Foreign visitors by region: the sum of daily unique visitor counts over the period shown (mobile-data based; a visitor staying three days counts three times). Source: Korea Tourism Organization open data.",
  "sources": [
   {
@@ -16,43 +16,43 @@
  "foreignVisitorsByRegion": [
   {
    "region": "Seoul",
-   "visitors": 4009738
+   "visitors": 5021677
   },
   {
    "region": "Incheon",
-   "visitors": 2658883
+   "visitors": 2869657
   },
   {
    "region": "Gyeonggi",
-   "visitors": 1848361
+   "visitors": 2417717
   },
   {
    "region": "Busan",
-   "visitors": 1542073
+   "visitors": 1833540
   },
   {
    "region": "Jeju",
-   "visitors": 1261430
+   "visitors": 1300517
   },
   {
    "region": "Gyeongnam",
-   "visitors": 703040
+   "visitors": 853184
   },
   {
    "region": "Gwangju & Jeonnam",
-   "visitors": 599543
+   "visitors": 725519
   },
   {
    "region": "Gyeongbuk",
-   "visitors": 467053
+   "visitors": 582434
   },
   {
    "region": "Chungnam",
-   "visitors": 376634
+   "visitors": 464447
   },
   {
    "region": "Chungbuk",
-   "visitors": 280379
+   "visitors": 345227
   }
  ]
 }
